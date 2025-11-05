@@ -1,0 +1,70 @@
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    .header-left {
+        font-size: 30px;
+        font-weight: bold;
+    }
+}
+
+.button-container {
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    .wagmi-button {
+        width: 400px;
+        height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #fff;
+        background-color: #78b53e;
+        border-radius: 8px;
+        border: none;
+        padding: 12px 24px;
+        cursor: pointer;
+    }
+
+    .viem-button {
+        width: 400px;
+        height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #fff;
+        background-color: #7d943f;
+        border-radius: 8px;
+        border: none;
+        padding: 12px 24px;
+        cursor: pointer;
+    }
+
+    .ether-button {
+        width: 400px;
+        height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #fff;
+        background-color: #445aa0;
+        border-radius: 8px;
+        border: none;
+        padding: 12px 24px;
+        cursor: pointer;
+    }
+    .active-button{
+        border: 3px solid #000000;
+    }
+    
+    // 组件容器样式
+    .component-container {
+        margin-top: 20px;
+        padding: 20px;
+        min-height: 400px;
+        background-color: #f5f5f5;
+        border-radius: 8px;
+    }
+}
